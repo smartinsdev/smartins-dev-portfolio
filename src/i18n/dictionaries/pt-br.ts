@@ -53,11 +53,6 @@ export const ptBr = {
         description:
           "Site institucional multilíngue de uma marcenaria de móveis sob medida: empresa, serviços, projetos selecionados e contato, numa interface responsiva pensada para visitantes de outros países.",
       },
-      blizzard: {
-        name: "Blizzard Conquer",
-        description:
-          "Portal de uma comunidade de MMORPG de fantasia: landing page temática, cadastro e login no banco de dados do jogo, rotas protegidas por sessão e central de downloads do cliente.",
-      },
       "ecommerce-ddd": {
         name: "Back-end de e-commerce com DDD",
         description:
