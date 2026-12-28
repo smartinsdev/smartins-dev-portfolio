@@ -6,7 +6,7 @@ import { ProjectCard } from "./project-card";
 
 export async function Projects() {
   const dict = await getDictionary();
-  // "04": a contagem com dois dígitos, como o número dos cards.
+  // "03": a contagem com dois dígitos, como o número dos cards.
   const count = String(projects.length).padStart(2, "0");
   const [lead, highlight] = dict.projects.headline;
 

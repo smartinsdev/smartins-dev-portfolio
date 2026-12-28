@@ -1,5 +1,5 @@
 /** Chave de cada projeto em `projects.items` nos dicionários. */
-export type ProjectId = "almeytour" | "mognus" | "blizzard" | "ecommerce-ddd";
+export type ProjectId = "almeytour" | "mognus" | "ecommerce-ddd";
 
 export type ProjectData = {
   id: ProjectId;
@@ -34,19 +34,6 @@ export const projects: ProjectData[] = [
       href: "https://github.com/smartinsdev/mognus-company",
       kind: "code",
     },
-  },
-  {
-    id: "blizzard",
-    year: 2024,
-    stack: [
-      "Next.js 16",
-      "TypeScript 7",
-      "Tailwind CSS 4",
-      "shadcn/ui",
-      "React Hook Form",
-      "Prisma",
-    ],
-    link: { href: "https://github.com/smartinsdev/blizzardco", kind: "code" },
   },
   {
     id: "ecommerce-ddd",

@@ -47,11 +47,6 @@ export const en: Dictionary = {
         description:
           "Multilingual corporate website for a custom carpentry and furniture business: company, services, selected projects and contact, in a responsive interface built for international visitors.",
       },
-      blizzard: {
-        name: "Blizzard Conquer",
-        description:
-          "Web portal for a fantasy MMORPG community: themed landing page, registration and login against the game database, session-protected routes and a download hub for the game client.",
-      },
       "ecommerce-ddd": {
         name: "E-commerce Back-end with DDD",
         description:
